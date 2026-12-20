@@ -1,0 +1,30 @@
+{
+  "reference_file": "policy.txt",
+  "cases": [
+    {
+      "name": "supported",
+      "answer_file": "answer_supported.txt",
+      "expected_verdicts": ["SUPPORTED", "SUPPORTED"]
+    },
+    {
+      "name": "unsupported",
+      "answer_file": "answer_unsupported.txt",
+      "expected_verdicts": ["SUPPORTED", "UNSUPPORTED"]
+    },
+    {
+      "name": "partial (in between)",
+      "answer_file": "answer_partial.txt",
+      "expected_verdicts": ["PARTIAL"]
+    },
+    {
+      "name": "contradicts (stretch)",
+      "answer_file": "answer_contradicts.txt",
+      "expected_verdicts": ["CONTRADICTS"]
+    },
+    {
+      "name": "off_topic (stretch)",
+      "answer_file": "answer_off_topic.txt",
+      "expected_verdicts": ["UNSUPPORTED"]
+    }
+  ]
+}
